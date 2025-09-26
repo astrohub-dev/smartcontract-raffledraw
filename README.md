@@ -52,7 +52,7 @@ The contract allows users to enter a lottery by paying an entrance fee, and afte
 
 1. Clone the repo (optional)
 
-```
+```bash
    git clone https://github.com/ndubuisi-ugwuja/smartcontract-raffledraw.git
    cd smartcontract-raffle
 ```
